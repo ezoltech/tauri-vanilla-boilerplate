@@ -1,0 +1,16 @@
+{
+  "name": "tauri-vanilla-boilerplate",
+  "version": "1.0.0",
+  "description": "Minimal Tauri v2 boilerplate with vanilla HTML/CSS/JS frontend",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "echo \"no frontend build needed\"",
+    "tauri": "tauri"
+  },
+  "devDependencies": {
+    "@tauri-apps/cli": "^2.13.0",
+    "vite": "^8.4.2"
+  }
+}
